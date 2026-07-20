@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voraxtv.com/sitemap.xml

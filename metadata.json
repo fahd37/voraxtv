@@ -1,0 +1,8 @@
+{
+  "name": "Voraxtv",
+  "description": "Voraxtv - N°1 IPTV Premium Stable en France & International 4K",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
